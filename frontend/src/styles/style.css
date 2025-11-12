@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #2b1055, #7597de);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  text-align: center;
+  color: #fff;
+}
+
+.login-card .title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.password-container {
+  position: relative;
+}
+
+.toggle-pass {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+  color: #ddd;
+  font-size: 0.9rem;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: #00ffcc;
+  color: #000;
+}
+
+.register-btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #00ffcc;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.message {
+  margin-top: 10px;
+  color: #ffeb3b;
+  font-size: 0.9rem;
+}
